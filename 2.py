@@ -5,7 +5,7 @@ def calc_dist(prog):
         index += waypoints[index + 1:].find(c) + 1
     return index
 
-prog = open("2_input.txt", "r").read().splitlines()[0]
+prog = open("data/2_input.txt", "r").read().splitlines()[0]
 print("Part 1:", calc_dist(prog))
 
 prog2 = ""

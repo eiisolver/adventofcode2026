@@ -1,6 +1,6 @@
 from collections import defaultdict
 
-lines = open("1_input.txt", "r").read().splitlines()
+lines = open("data/1_input.txt", "r").read().splitlines()
 ids = [int(line) for line in lines]
 id_counts = defaultdict(int)
 for id in ids:

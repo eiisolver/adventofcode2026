@@ -1,7 +1,7 @@
 from itertools import combinations
 from grid import Grid, Pos
 
-lines = open("3_input.txt", "r").read().splitlines()
+lines = open("data/3_input.txt", "r").read().splitlines()
 
 part1 = 0
 for row, line in enumerate(lines):

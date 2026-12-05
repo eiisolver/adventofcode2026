@@ -15,7 +15,7 @@ def least_nr_instr(barcode: str) -> int:
             return i
     raise ValueError
 
-lines = open("4_input.txt", "r").read().splitlines()
+lines = open("data/4_input.txt", "r").read().splitlines()
 part1 = sum(least_nr_instr(barcode) for barcode in lines)
 print("Part 1:", part1)
 
