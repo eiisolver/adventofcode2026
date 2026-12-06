@@ -27,7 +27,7 @@ while len(temp_graph) > 1:
             border_nodes.append(n)
     for n in border_nodes:
         remove_node(temp_graph, n)
-part1 = list(graph.keys())[0]
+part1 = list(temp_graph.keys())[0]
 print("Part 1:", part1)
 
 # Part 2
@@ -68,6 +68,6 @@ goal = {1: (47, 30), 2: (29, 59), 3: (56, 35)}
 for id in [1, 2, 3, 2026]:
     c = id_to_coord[id]
     # Note: transformation was found manually
-    x = 60 - c[0]
-    y = 26 + c[1]
+    x = 20 + c[1]
+    y = 66 - c[0]
     print(id, ":", c, ", translated:", x, y, ", should be:", goal.get(id))
