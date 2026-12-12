@@ -95,6 +95,16 @@ class Grid:
             for col in range(self.cols):
                 yield Pos.create(row, col)
 
+    def items(self, values) -> Iterator[(Pos, any)]:
+        """
+        Iterates over all positions on the grid, yields (Pos, value) objects.
+        """
+        for row in range(self.rows):
+            for col in range(self.cols):
+                pos = Pos.create(row, col)
+                yield (pos, values[pos.row][pos.col])
+
+
     def walk(self, start: Pos, delta: Pos, include_start: bool = False):
         """
         Generator that yields positions, walking from start, until leaving the grid.
